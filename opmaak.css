@@ -1,13 +1,9 @@
 body {
     background-color: lightblue;
+    font-family: Verdana;
 }
 
-.p1 {
-    color: red;
-    font-family: Verdana, sans-serif;
-}
-
-.p2 {
+p{
     color: red;
     font-style: italic;
     font-variant: small-caps;
