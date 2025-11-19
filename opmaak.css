@@ -1,0 +1,14 @@
+body {
+    background-color: lightblue;
+}
+
+.p1 {
+    color: red;
+    font-family: Verdana, sans-serif;
+}
+
+.p2 {
+    color: red;
+    font-style: italic;
+    font-variant: small-caps;
+}
